@@ -9,7 +9,7 @@ Stråke is a fictional violin-making atelier in Gothenburg, making six instrumen
 ## Design Direction
 
 - **Visual style**: Crafted wood — warm cream, amber wood, gold
-- **Typography**: Cormorant Garamond (elegant serif) + Inter (body)
+- **Typography**: Cormorant Garamond (elegant serif) + Karla (body)
 - **Palette**: Cream `#F0E8DA`, Wood `#6E3B1E`, Gold `#B08D3A`
 - **Imagery**: Photography-led — makers, instruments, wood (Pexels, stored locally)
 - **Motion**: Scroll reveals, hover zooms
