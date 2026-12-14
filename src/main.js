@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Stråke Fiolateljé AB · Göteborg</span>
+      <span class="footer-copy">© 2026 Stråke Fiolateljé AB, Göteborg</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/strake" target="_blank" rel="noopener noreferrer" aria-label="Stråke on GitHub">
         ${GH_ICON} temidayoxyz/strake
       </a>
