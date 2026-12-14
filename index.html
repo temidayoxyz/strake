@@ -16,22 +16,39 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-maker.jpg" alt="Violin maker concentrating on repairs in a dimly lit workshop" width="1800" height="1200" />
-      </div>
-      <div class="hero-copy container">
-        
-        <h1>One room,<br /><em>one bench, one instrument</em></h1>
-        <p class="lede">Violin atelier, Gothenburg, Est. 1994. Stråke makes new violins, violas, and cellos — and restores the old ones. Everything happens in one room, by hand, at the pace the wood demands.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./instruments.html">The instruments</a>
-          <a class="btn btn-ghost" href="#workshop">The workshop</a>
+    <section class="hero hero--bench">
+      <div class="bench-grid">
+        <div class="hero-copy bench-copy">
+          <h1>One room,<br /><em>one bench, one instrument</em></h1>
+          <p class="lede">Violin atelier, Gothenburg, Est. 1994. Stråke makes new violins, violas, and cellos — and restores the old ones. Everything happens in one room, by hand, at the pace the wood demands.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./instruments.html">The instruments</a>
+            <a class="btn btn-ghost" href="#workshop">The workshop</a>
+          </div>
+        </div>
+        <aside class="bench-notes" aria-label="Maker notes">
+          <ul class="bench-notes-list">
+            <li>
+              <span class="bench-note-val">10 yr</span>
+              <span class="bench-note-label">the wood seasons in the attic</span>
+            </li>
+            <li>
+              <span class="bench-note-val">6</span>
+              <span class="bench-note-label">new instruments per year</span>
+            </li>
+            <li>
+              <span class="bench-note-val">31 yr</span>
+              <span class="bench-note-label">of continuous making</span>
+            </li>
+          </ul>
+        </aside>
+        <div class="bench-photo">
+          <img src="/img/hero-maker.jpg" alt="Violin maker concentrating on repairs in a dimly lit workshop" width="1800" height="1200" />
         </div>
       </div>
     </section>
